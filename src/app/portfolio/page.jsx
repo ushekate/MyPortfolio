@@ -7,15 +7,11 @@ import 'boxicons/css/boxicons.min.css';
 // import { motion } from "framer-motion";
 import GestureImage from './animation';
 import "../globals.css";
-// import { About } from './about';
-// import Skills from './skills';
-// import Projects from './projects';
-// import Contact from './contact';
 import TypeWriter from './typewriter';
 import Navbar from '@/components/header/navbar';
 
 
-export default function Test() {
+export default function PortfolioPage() {
 
     return (
         <div id="page">
