@@ -9,7 +9,7 @@ export default function Navbar() {
 
     const links = [
         { href: "/portfolio/home", label: "Home" },
-        { href: "/portfolio/about", label: "About" },
+        { href: "/portfolio/about/page", label: "About" },
         { href: "/portfolio/skills", label: "Skills" },
         { href: "/portfolio/projects", label: "Projects" },
         { href: "/portfolio/experience", label: "Experience" },
