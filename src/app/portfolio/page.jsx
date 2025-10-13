@@ -29,7 +29,7 @@ export default function PortfolioPage() {
                     </div>
                 </div>
             </div>
-            {/* <div>
+            <div>
                 <About />
             </div>
             
@@ -42,7 +42,7 @@ export default function PortfolioPage() {
             </div>
             <div>
                 <Contact />
-            </div> */}
+            </div>
         </div>
 
     );
