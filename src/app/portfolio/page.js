@@ -25,7 +25,7 @@ export default function PortfolioPage() {
             <div id="home" className='h-screen pt-40'>
                 <div className="grid sm:grid-cols-1 md:grid-cols-2 gap-4 px-10">
                     <div className="text-3xl text-gray-800 sm:pt-20 md:pt-40 sm:pl-54 justify-center">
-                        <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
+                        <h1 className="mb-4">
                             Hey! I'm <span className="text-black font-semibold">Unnati</span>
                             <div>and I'm a passionate</div>
                         </h1>
