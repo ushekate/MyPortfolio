@@ -1,0 +1,80 @@
+@import "tailwindcss";
+/* @import url('https://unpkg.com/aos@2.3.1/dist/aos.css'); */
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.element{
+  background-image: linear-gradient(to bottom right, rgb(232, 152, 121),rgb(231, 89, 221), rgb(145, 183, 233));
+}
+
+#page{
+    /* height: 100%; */
+    width: 100%;
+    background-color: rgb(255, 89, 0); /* For browsers that do not support gradients */
+    background-image: linear-gradient(to bottom right, rgb(232, 152, 121),rgb(231, 89, 221), rgb(145, 183, 233));
+}
+
+#image{
+  border-radius: 45%;
+  animation: float 3s ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes float{
+  0% {
+    transform: translateY(0);
+  }
+  50%{
+    transform: translateY(-30);
+  }
+  100%{
+    transform: translateY(0);
+  }
+}
+
+/* globals.css */
+html, body {
+  overflow: auto;
+  scrollbar-width: none; /* Firefox */
+}
+
+html::-webkit-scrollbar, 
+body::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+
+
+
