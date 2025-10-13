@@ -52,23 +52,3 @@ export default function Home() {
     </main>
   );
 }
-
-
-
-
-
-
-
-
-
-
-// import Image from "next/image";
-// import Test from "./test/page";
-
-// export default function Home() {
-//   return (
-//     <div className="flex flex-col items-center justify-items-center min-h-screen gap-16 font-[family-name:var(--font-geist-sans)]">
-//       <Test />
-//     </div>
-//   );
-// }
