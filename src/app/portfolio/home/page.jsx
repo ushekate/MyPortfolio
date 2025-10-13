@@ -11,8 +11,8 @@ export default function Test() {
     return (
         <div id="page" className="min-h-screen bg-gradient-to-b from-blue-50 via-white to-gray-100">
             <Navbar />
-            <div id="home" className="pt-18 sm:pt-36 md:pt-30 px-6">
-                <div className="grid sm:grid-cols-1 md:grid-cols-2 gap-8 items-center max-w-7xl mx-auto">
+            <div id="home" className="pt-18 sm:pt-10 md:pt-10 px-6">
+                <div className="grid sm:grid-cols-1 md:grid-cols-2 gap-2 items-center max-w-7xl mx-auto">
                     
                     <motion.div
                         initial={{ opacity: 0, x: -50 }}
@@ -31,13 +31,13 @@ export default function Test() {
 
                         <div className="flex flex-wrap gap-4 justify-center md:justify-start pt-4">
                             <a
-                                href="/portfolio/projects"
+                                href="/projects"
                                 className="px-6 py-3 rounded-2xl bg-blue-700 text-white font-medium shadow-md hover:bg-blue-800 transition"
                             >
                                 View My Work
                             </a>
                             <a
-                                href="/portfolio/contact"
+                                href="/contact"
                                 className="px-6 py-3 rounded-2xl border border-blue-700 text-blue-700 font-medium hover:bg-blue-50 transition"
                             >
                                 Contact Me
