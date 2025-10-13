@@ -52,7 +52,7 @@ const projects = [
 
 export default function Projects(){
   return (
-    <section id="projects" className="py-6 element h-screen pt-16">
+    <section id="projects" className="py-6 element min-h-screen pt-16">
       <Navbar />
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="text-3xl font-bold mb-10 pt-5 text-center">Projects</h2>
