@@ -1,16 +1,16 @@
 'use client';
 
 import React, { useEffect } from 'react';
-import Image from "next/image";
+// import Image from "next/image";
 import 'boxicons/css/boxicons.min.css';
 // import * as motion from "motion/react-client";
-import { motion } from "framer-motion";
+// import { motion } from "framer-motion";
 import GestureImage from './animation';
 import "../globals.css";
-import { About } from './about';
-import Skills from './skills';
-import Projects from './projects';
-import Contact from './contact';
+// import { About } from './about';
+// import Skills from './skills';
+// import Projects from './projects';
+// import Contact from './contact';
 import TypeWriter from './typewriter';
 import Navbar from '@/components/header/navbar';
 
