@@ -2,7 +2,7 @@ import Navbar from "@/components/header/navbar";
 import React from "react";
 import 'boxicons/css/boxicons.min.css';
 
-const Contact = () => {
+export default function Contact(){
     return (
         <section id="contact" className="element min-h-screen">
             <Navbar />
@@ -95,5 +95,3 @@ const Contact = () => {
         </section>
     );
 };
-
-export default Contact;

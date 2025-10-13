@@ -60,7 +60,7 @@ const experiences = [
   },
 ];
 
-const Experience = () => {
+export default function Experience(){
   return (
     <section id="experience" className="element min-h-screen py-16 bg-gray-50">
       <Navbar />
@@ -107,5 +107,3 @@ const Experience = () => {
     </section>
   );
 };
-
-export default Experience;

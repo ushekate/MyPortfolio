@@ -50,7 +50,7 @@ const projects = [
   }
 ];
 
-const Projects = () => {
+export default function Projects(){
   return (
     <section id="projects" className="py-6 element h-screen pt-16">
       <Navbar />
@@ -90,4 +90,3 @@ const Projects = () => {
   );
 };
 
-export default Projects;

@@ -4,7 +4,7 @@ import React from "react";
 import { FaDownload, FaExternalLinkAlt } from "react-icons/fa";
 
 
-const About = () => {
+export default function About(){
   return (
     <section id="about" className="element min-h-screen bg-gradient-to-b from-gray-50 via-white to-gray-100">
       <Navbar />
@@ -82,4 +82,3 @@ const About = () => {
   );
 };
 
-export default About;

@@ -22,7 +22,7 @@ const skills = [
   {name: "C++", icon: <SiCplusplus className="text-blue-600" />},
 ];
 
-const Skills = () => {
+export default function Skills(){
   return (
     <section id="skills" className="py-10 element min-h-screen">
       <Navbar />
@@ -42,5 +42,3 @@ const Skills = () => {
     </section>
   );
 };
-
-export default Skills;
