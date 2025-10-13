@@ -3,7 +3,8 @@
 import React, { useEffect } from 'react';
 import Image from "next/image";
 import 'boxicons/css/boxicons.min.css';
-import * as motion from "motion/react-client"
+// import * as motion from "motion/react-client";
+import { motion } from "framer-motion";
 import GestureImage from './animation';
 import "../globals.css";
 import { About } from './about';
@@ -32,7 +33,7 @@ export default function Test() {
                     </div>
                 </div>
             </div>
-            <div>
+            {/* <div>
                 <About />
             </div>
             
@@ -45,7 +46,7 @@ export default function Test() {
             </div>
             <div>
                 <Contact />
-            </div>
+            </div> */}
         </div>
 
     );
