@@ -1,4 +1,5 @@
 // components/Skills.js
+'use client';
 import Navbar from "@/components/header/navbar";
 import React from "react";
 import { FaReact, FaNodeJs, FaHtml5, FaCss3Alt, FaGitAlt, FaJava } from "react-icons/fa";
