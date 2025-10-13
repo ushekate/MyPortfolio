@@ -9,7 +9,11 @@ import GestureImage from './animation';
 import "../globals.css";
 import TypeWriter from './typewriter';
 import Navbar from '@/components/header/navbar';
-
+import About from './about/page';
+import Skills from './skills/page';
+import Projects from './projects/page';
+import Contact from './contact/page';
+import Experience from './experience/page';
 
 export default function PortfolioPage() {
 
@@ -40,6 +44,11 @@ export default function PortfolioPage() {
             <div>
                 <Projects />
             </div>
+
+            <div>
+                <Experience />
+            </div>
+
             <div>
                 <Contact />
             </div>
