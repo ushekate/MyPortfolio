@@ -7,6 +7,9 @@ import * as motion from "motion/react-client"
 import GestureImage from './animation';
 import "../globals.css";
 import About from './about';
+import Skills from './skills';
+import Projects from './projects';
+import Contact from './contact';
 import TypeWriter from './typewriter';
 import Navbar from '@/components/header/navbar';
 
