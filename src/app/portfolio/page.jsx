@@ -6,7 +6,7 @@ import 'boxicons/css/boxicons.min.css';
 import * as motion from "motion/react-client"
 import GestureImage from './animation';
 import "../globals.css";
-import About from './about';
+import { About } from './about';
 import Skills from './skills';
 import Projects from './projects';
 import Contact from './contact';

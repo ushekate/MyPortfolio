@@ -2,8 +2,7 @@
 import Navbar from "@/components/header/navbar";
 import React from "react";
 import { FaDownload, FaExternalLinkAlt } from "react-icons/fa";
-import { GrYoga } from "react-icons/gr";
-import { FaRunning } from "react-icons/fa";
+
 
 const About = () => {
   return (
@@ -33,7 +32,6 @@ const About = () => {
             </p>
           </div>
 
-          {/* Right - Education Timeline */}
           {/* Resume Buttons */}
           <div>
             <div className="flex flex-wrap gap-4 justify-center md:justify-start py-4">
