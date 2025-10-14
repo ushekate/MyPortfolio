@@ -36,15 +36,15 @@ export default function About(){
           <div>
             <div className="flex flex-wrap gap-4 justify-center md:justify-start py-4">
               <a
-                href="/UnnatiResume.pdf"
+                href="/Resume.pdf"
                 target="_blank"
                 className="flex items-center gap-2 px-6 py-3 rounded-xl bg-blue-600 text-white font-medium shadow-md hover:bg-blue-700 transition"
               >
                 View Resume <FaExternalLinkAlt size={16} />
               </a>
               <a
-                href="/UnnatiResume.pdf"
-                download="UnnatiResume.pdf"
+                href="/Resume.pdf"
+                download="Resume.pdf"
                 className="flex items-center gap-2 px-6 py-3 rounded-xl border border-blue-600 text-blue-600 font-medium hover:bg-blue-50 transition"
               >
                 Download Resume <FaDownload size={16} />
